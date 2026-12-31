@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dataset (keep folder placeholder only)
+data/*
+!data/.gitkeep
+
+# Generated outputs & archives
+outputs/
+*.zip
+*.mp4
+*.avi
